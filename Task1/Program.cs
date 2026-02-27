@@ -58,6 +58,18 @@ namespace Task1
              Task 5!
             */
 
+            Console.WriteLine("Enter a name:");
+            String name2 = Console.ReadLine();
+
+            Console.WriteLine("Enter a population:");
+            long population = long.Parse(Console.ReadLine());
+
+            Console.WriteLine("Enter the temparature in Celsius:");
+            double temp = double.Parse(Console.ReadLine());
+
+            Console.WriteLine("Are you a student? (True/False):");
+            bool isStudent = bool.Parse(Console.ReadLine());
+
             // Console replies with the year, name and favorite color.
             Console.WriteLine("======Task 1=====");
             Console.WriteLine("The year is " + year);
@@ -70,6 +82,7 @@ namespace Task1
             Console.WriteLine("Do you like programming?" + Programmer);
             Console.WriteLine("======Task 4=====");
             Console.WriteLine("The area of a circle with a radius of" + radius + " is " + area + ".");
+            Console.WriteLine("======Task 5=====");
 
         }
     }

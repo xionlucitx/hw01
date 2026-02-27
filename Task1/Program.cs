@@ -41,20 +41,32 @@ namespace Task1
             Console.WriteLine("Do you like programming? (True/False)");
             bool Programmer = bool.Parse(Console.ReadLine());
 
+             /* 
+             Task 4
+            */
 
-            /*
-                User variables are year, name and color.
-                Below is the console reply.
+            const double Pi = 3.14159;
+
+            double radius = 5;
+
+            double area = Pi * radius * radius;
+
+             /* 
+             Task 5
             */
 
             // Console replies with the year, name and favorite color.
+            Console.WriteLine("======Task 1=====");
             Console.WriteLine("The year is " + year);
             Console.WriteLine("Your name is: " + name);
             Console.WriteLine("Your favorite color is: " + color);
+            Console.WriteLine("======Task 3=====");
             Console.WriteLine("Your age is: " + name);
             Console.WriteLine("Your height is: " + height);
             Console.WriteLine("Your favorite letter is: " + letter);
             Console.WriteLine("Do you like programming?" + Programmer);
+            Console.WriteLine("======Task 4=====");
+            Console.WriteLine("The area of a circle with a radius of" + radius + " is " + area + ".");
 
         }
     }

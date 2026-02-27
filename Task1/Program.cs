@@ -58,15 +58,19 @@ namespace Task1
              Task 5!
             */
 
+            // Asks for a name.
             Console.WriteLine("Enter a name:");
             String name2 = Console.ReadLine();
 
+            // Asks for a population.
             Console.WriteLine("Enter a population:");
             long population = long.Parse(Console.ReadLine());
 
+            // Asks for a temperature.
             Console.WriteLine("Enter the temparature in Celsius:");
             double temp = double.Parse(Console.ReadLine());
 
+            // Asks if the user is a student.
             Console.WriteLine("Are you a student? (True/False):");
             bool isStudent = bool.Parse(Console.ReadLine());
 
@@ -83,6 +87,10 @@ namespace Task1
             Console.WriteLine("======Task 4=====");
             Console.WriteLine("The area of a circle with a radius of" + radius + " is " + area + ".");
             Console.WriteLine("======Task 5=====");
+            Console.WriteLine("A person's name is " + name2 + ".");
+            Console.WriteLine("The population of a city is " + population + ".");
+            Console.WriteLine("The temperature is " + temp + " degrees Celsius.");
+            Console.WriteLine("Is the person a student? " + isStudent);
 
         }
     }

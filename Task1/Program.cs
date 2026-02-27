@@ -7,7 +7,7 @@ namespace Task1
         {
 
             /* 
-             Task 1
+             Task 1!
             */
 
             // Gets the current year.
@@ -22,7 +22,7 @@ namespace Task1
             string color = Console.ReadLine();
             
              /* 
-             Task 3
+             Task 3!
             */
             
             // Asks for the users age.
@@ -42,17 +42,20 @@ namespace Task1
             bool Programmer = bool.Parse(Console.ReadLine());
 
              /* 
-             Task 4
+             Task 4!
             */
 
+            // Life of Pi.
             const double Pi = 3.14159;
 
+            // Circle radius.
             double radius = 5;
 
+            // Area of a circle calculation.
             double area = Pi * radius * radius;
 
              /* 
-             Task 5
+             Task 5!
             */
 
             // Console replies with the year, name and favorite color.
